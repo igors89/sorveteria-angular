@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
 import { ISabor } from '../../models/sabor';
 import { SorveteService } from '../../services/sorvete.service';
-import { NgFor } from '@angular/common';
+import { NgFor, NgIf } from '@angular/common';
 
 @Component({
   selector: 'app-sabores',
-  imports: [NgFor],
+  imports: [NgFor, NgIf],
   templateUrl: './sabores.component.html',
   styleUrl: './sabores.component.css'
 })

@@ -7,6 +7,8 @@
             <ul>
               <li *ngFor="let sabor of sabores">
                 <strong>{{sabor.nome}}</strong> (Tipo: {{sabor.tipo}})
+                <span *ngIf="sabor.disponivel"> - Disponível</span>
+                <span *ngIf="!sabor.disponivel"> - Indisponível</span>
               </li>
             </ul>
         </div>
