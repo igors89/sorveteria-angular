@@ -1,0 +1,14 @@
+<main>
+    <section class="sabores">
+        <h2>Nossos Sabores</h2>
+        <div class="card">
+            <!-- <h3>Sabores Clássicos</h3>
+            <p>Aqui você pode escrever os sabores disponíveis, como chocolate, morango, baunilha, napolitano e muito mais!</p> -->
+            <ul>
+              <li *ngFor="let sabor of sabores">
+                <strong>{{sabor.nome}}</strong> (Tipo: {{sabor.tipo}})
+              </li>
+            </ul>
+        </div>
+    </section>
+</main>
